@@ -7,7 +7,20 @@
         <link>https://raw.githubusercontent.com/felipehn/deskwarp-updates/main/appcast-beta.xml</link>
         <description>DeskWarp beta releases — early builds with the latest features.</description>
         <language>en</language>
-        <!-- Beta releases will appear here. -->
-        <!-- Stable releases are also included so beta users can upgrade to stable. -->
+
+        <item>
+            <title>DeskWarp 0.1.0 Beta 1</title>
+            <pubDate>Sun, 31 Aug 2026 15:09:00 +0000</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://github.com/felipehn/deskwarp-updates/releases/tag/v0.1.0-beta1</sparkle:releaseNotesLink>
+            <enclosure
+                url="https://github.com/felipehn/deskwarp-updates/releases/download/v0.1.0-beta1/DeskWarp-0.1.0-beta1.dmg"
+                length="5632991"
+                type="application/octet-stream"
+                sparkle:edSignature="H2J/b26tKB/7GEwLOqbdK7mR/MZF6rWXigukGgumjvHlkcM7yn5yKc+OvzuZQEJ/oJ8gmD1Jr6UVUZAdso1FAw=="/>
+        </item>
+
     </channel>
 </rss>
