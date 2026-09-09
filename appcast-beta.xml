@@ -9,17 +9,17 @@
         <language>en</language>
 
         <item>
-            <title>DeskWarp 0.1.0 Beta 1</title>
-            <pubDate>Sun, 31 Aug 2026 15:09:00 +0000</pubDate>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <title>DeskWarp 0.1.1 Beta 2</title>
+            <pubDate>Tue, 09 Sep 2026 00:00:00 +0000</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://github.com/felipehn/deskwarp-updates/releases/tag/v0.1.0-beta1</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink>https://github.com/felipehn/deskwarp-updates/releases/tag/latest-beta</sparkle:releaseNotesLink>
             <enclosure
-                url="https://github.com/felipehn/deskwarp-updates/releases/download/v0.1.0-beta1/DeskWarp-0.1.0-beta1.dmg"
-                length="5632991"
+                url="https://github.com/felipehn/deskwarp-updates/releases/download/latest-beta/DeskWarp-beta.dmg"
+                length="5893182"
                 type="application/octet-stream"
-                sparkle:edSignature="H2J/b26tKB/7GEwLOqbdK7mR/MZF6rWXigukGgumjvHlkcM7yn5yKc+OvzuZQEJ/oJ8gmD1Jr6UVUZAdso1FAw=="/>
+                sparkle:edSignature="T3zUNpwaqqgUTCBW6gl597DWTMhYaKz+04qFZVI94/Q6Zs3JGqp0p4zLfP0Y5y2Xhgyim1u7z5rT9qEPLQ27Cg=="/>
         </item>
 
     </channel>
