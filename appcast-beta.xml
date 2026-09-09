@@ -17,9 +17,9 @@
             <sparkle:releaseNotesLink>https://github.com/felipehn/deskwarp-updates/releases/tag/latest-beta</sparkle:releaseNotesLink>
             <enclosure
                 url="https://github.com/felipehn/deskwarp-updates/releases/download/latest-beta/DeskWarp-beta.dmg"
-                length="5893182"
+                length="5909568"
                 type="application/octet-stream"
-                sparkle:edSignature="T3zUNpwaqqgUTCBW6gl597DWTMhYaKz+04qFZVI94/Q6Zs3JGqp0p4zLfP0Y5y2Xhgyim1u7z5rT9qEPLQ27Cg=="/>
+                sparkle:edSignature="A+BqOa24oykHPzA91DTQ80nnHAON3BytDVkYe3uoJdXXzKR3VBRyonwwfOUEVWeAkU2aSKcW+uRq8zN8NIFABw=="/>
         </item>
 
     </channel>
