@@ -9,6 +9,26 @@
         <language>en</language>
 
         <item>
+            <title>DeskWarp 0.2.1 Beta 4</title>
+            <pubDate>Thu, 17 Dec 2026 21:18:45 +0000</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>What's new in 0.2.1</h3>
+                <ul>
+                    <li>The Screen Picker HUD now lays out display cards to match your <strong>real monitor arrangement</strong> — position, size, and orientation (portrait/landscape, vertical offsets) mirror System Settings → Displays instead of a uniform equal-size row.</li>
+                    <li>Fixed the selection/express-move highlight border being partially hidden behind the menu bar on some displays.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/felipehn/deskwarp-updates/releases/download/latest-beta/DeskWarp-beta.dmg"
+                length="6004487"
+                type="application/octet-stream"
+                sparkle:edSignature="J9DwA5ESSXjlIEyei+3jlsbx50GhukNg5rk7NnpZrnCCa9oVdQ9uUBR1862O9vlfALAFOA2wNOeaZHYWhMYiDg=="/>
+        </item>
+
+        <item>
             <title>DeskWarp 0.2.0 Beta 3</title>
             <pubDate>Fri, 09 Oct 2026 06:49:37 +0000</pubDate>
             <sparkle:version>3</sparkle:version>
